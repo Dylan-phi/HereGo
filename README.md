@@ -21,15 +21,15 @@ TECHNOLOGIES USED:
 The project was developed using HTML, CSS, JavaScript, and REST API integration through the Fetch API.
 
 PROJECT LINKS
-Live Frontend: https://dylan-phi.github.io/taskflow/
-GitHub Repository: https://github.com/Dylan-phi/taskflow 
+Live Frontend: https://github.com/Dylan-phi/HereGo
+GitHub Repository: https://github.com/Dylan-phi/HereGo 
 Hosted Backend API: https://6a1d3348bcc4f20d5ca421e3.mockapi.io/tasks
 
 RUNNING THE PROJECT:
 
 Option 1: Using the Hosted Backend
 1. Clone the repository
-   git clone https://github.com/Dylan-phi/taskflow.git
+   git clone [https://github.com/Dylan-phi/taskflow.git](https://github.com/Dylan-phi/HereGo.git)
 
 2. Open project folder
    cd taskflow
